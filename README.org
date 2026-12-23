@@ -1,0 +1,3 @@
+* Checking if org mode is supported
+** It should be awesome if it's the case
+Yay or nay
